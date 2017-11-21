@@ -4,3 +4,11 @@ GDG-Connect is an open-source Android app that helps community member to communi
 
 ## DEVELOPER GUIDELINES
 
+[Developer Guides](https://github.com/GDG-Hyderabad/GDG-Connect/wiki/Developer-Guidelines)
+
+[Application architecture](https://github.com/GDG-Hyderabad/GDG-Connect/wiki/Application-Architecture)
+
+[Code Style Guide Lines](https://github.com/GDG-Hyderabad/GDG-Connect/wiki/Code-Style-Guidlines)
+
+[Issue Tracker Guidelines](https://github.com/GDG-Hyderabad/GDG-Connect/wiki/Issue-Tracker-guidelines)
+
